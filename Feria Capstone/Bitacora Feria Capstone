@@ -1,0 +1,41 @@
+Feria Capstone - 03.12.2026
+
+1. Resumen de la jornada y distribución de roles
+
+La Feria Capstone Intermedio se dividió en dos instancias paralelas:
+- Competencia de pitch cronometrada frente a una comisión docente
+- La exposición abierta en stand con evaluación por parte del jurado designado por la universidad.
+
+Para cubrir ambas instancias simultáneamente, el equipo distribuyó sus responsabilidades de la siguiente manera:
+- Representantes en Competencia de Pitch:Cristóbal Lara y Felipe Pezoa.
+- Encargados de Stand y Demostración Técnica:Matías Opazo y Ariel Segal.
+
+2. Competencia de Pitch (2 minutos)
+
+La competencia funcionó mediante turnos programados por horario frente a una comisión de profesores, con un límite estricto de 2 minutos.
+
+Como nos fue?: Cristóbal Lara y Felipe Pezoa presentaron la propuesta siguiendo la estructura trabajada previamente. Si bien la presentación tuvo algunos altos y bajos 
+propios de la presión del formato breve y faltaron un par de segundos para redondear el cierre debido al corte estricto del tiempo, se logró exponer el proyecto y cumplir 
+con la instancia frente a la comisión.
+
+3. Montaje y Exposición en el Stand
+Matías Opazo y Ariel Segal estuvieron a cargo del stand presentando el proyecto tanto a visitantes generales como al jurado evaluador.
+Implementación y recursos desplegados:
+ -Prototipo físico operativo
+ -Apoyo digital (dos notebooks):
+     -Notebook 1:Proyección en tiempo real del dashboard
+     -Notebook 2:Visualización del póster del proyecto
+ -Dificultades: Debido a problemas externos de gestión, el póster no pudo ser impreso en formato físico antes del evento,  y los monitores alternativos facilitados en el recinto no 
+                funcionaron (se probaron tres equipos sin éxito). Para compensar la falta de gráfica impresa y hacer más atractivo el stand, se utilizaron restos y filamento de desecho 
+                de la impresión 3D como representación visual a escala del "material particulado", recurso que fue valorado positivamente por varios integrantes del jurado por su creatividad.
+
+4. Evaluación del Jurado y Retroalimentación Recibida
+Durante la jornada, distintos profesores del jurado visitaron el stand para evaluar la solución y realizar preguntas técnicas y de proyección.
+
+5. Retroalimentación clave para el cierre del proyecto
+Del intercambio con los evaluadores (aunque no todos nos entregaron una retroalimentación) surgieron dos recomendaciones centrales que guiaron el cierre del informe final y la preparación para 
+la última presentación de la asignatura:
+ - Acotar el alcance al prototipo real (retiro del extractor): Se recomendó retirar de la propuesta y del prototipo la activación automática de un extractor mediante relé, dado que no fue posible 
+   conseguir e integrar dicho componente a tiempo. El criterio fue mantener total coherencia demostrando únicamente lo que el sistema efectivamente ejecuta en la actualidad, dejando la extracción como proyección futura.
+ - Incorporación de base de datos histórica como proyección: Se sugirió desarrollar a futuro una base de datos para registrar el historial de material particulado, gases, temperatura y humedad, permitiendo entregar reportes y 
+   trazabilidad útil para la administración de Hub Providencia.
